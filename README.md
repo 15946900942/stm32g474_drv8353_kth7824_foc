@@ -1,0 +1,2 @@
+# stm32g474_drv8353_kth7824_foc
+Based on STM32G474 DRV8353 KTH7824 FOC
